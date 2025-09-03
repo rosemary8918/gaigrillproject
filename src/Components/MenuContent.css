@@ -1,0 +1,115 @@
+/* Container padding */
+.menu-container {
+  padding: 2rem;
+}
+
+/* Category section */
+.menu-section {
+  margin-bottom: 3rem;
+  padding-bottom: 1rem;
+}
+
+.menu-section h2 {
+  font-size: 2.5rem;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+  color: #800000;
+  text-align: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px double #e0b400; 
+}
+
+/* Type section */
+.menu-category {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-bottom: 2px solid #ccc; /* line for type */
+}
+
+.menu-category h3 {
+  font-size: 2rem;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Flex grid for item boxes */
+.menu-items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem; /* gap between boxes */
+}
+
+/* Individual menu item */
+.menu-item {
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  /* 3 items per row: subtract total gaps (2 gaps between 3 items) */
+  flex: 0 0 calc((100% - 2rem * 2) / 3);
+  min-height: 220px; /* uniform height */
+}
+
+/* Item title */
+.menu-item h4 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Quantity + add to cart controls */
+.menu-item-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-controls button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #888;
+  background: #ad4747;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-to-cart-btn {
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.85rem;
+  width: 200px;
+  text-align: center;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
